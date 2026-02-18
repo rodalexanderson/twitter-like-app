@@ -5,7 +5,9 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyCB6l4O3HzzZ3uMHseKjS7L-X2voEFdRSo",
+```typescript
+apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+```
   authDomain: "twitterapp-aad25.firebaseapp.com",
   projectId: "twitterapp-aad25",
   storageBucket: "twitterapp-aad25.appspot.com",
